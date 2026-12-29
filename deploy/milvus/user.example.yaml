@@ -1,0 +1,11 @@
+credential:
+  siliconflow_apikey:
+    apikey: ""
+
+function:
+  rerank:
+    model:
+      providers:
+        siliconflow:
+          credential: siliconflow_apikey
+          url: https://api.siliconflow.cn/v1/rerank
